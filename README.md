@@ -4,6 +4,7 @@ Ludvig Dillén, Sebastian Cavada, Mårten Wadenbäck, Anders Heyden,
 Michael Felsberg, Magnus Oskarsson, and Viktor Larsson
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.24222-b31b1b)](https://arxiv.org/abs/2612.24222)
+[![Project page](https://img.shields.io/badge/Project%20page-DeCo-2563eb)](https://ludvigdillen.com/DeCo/)
 
 ## Overview
 
