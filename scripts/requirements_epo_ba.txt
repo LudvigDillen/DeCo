@@ -1,0 +1,3 @@
+# Tracker dependencies from VGGT's demo requirements; install in the epo env.
+hydra-core==1.3.2
+lightglue @ git+https://github.com/jytime/LightGlue.git@2f23ca2ea9638cecad7f7220795210fc6b8353c3

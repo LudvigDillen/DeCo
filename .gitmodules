@@ -1,0 +1,10 @@
+[submodule "third_party/epo"]
+	path = third_party/epo
+	url = https://github.com/LudvigDillen/EPO.git
+[submodule "third_party/blast3r"]
+	path = third_party/blast3r
+	url = https://github.com/Sebo-the-tramp/blast3r.git
+[submodule "third_party/mpsfm"]
+	path = third_party/mpsfm
+	url = https://github.com/vlarsson/mpsfm.git
+	branch = multi_basis_depth

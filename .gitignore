@@ -1,0 +1,33 @@
+__pycache__/
+.idea/
+.vscode/
+
+# Dataset files.
+datasets/7scenes*
+datasets/mip360*
+datasets/t2*
+datasets/eth3d*
+datasets/terrasky3d*
+datasets/scannetpp*
+datasets/__pycache__/
+split_files/
+datasets/hypersim*
+
+# Model checkpoints.
+/checkpoints/
+
+# Outputs.
+results_*/
+
+images/
+SPDIR/
+benchmark/
+reconstructions/
+tmp/
+.codex
+*.rrd
+tools/eth3d_multi_view_evaluation/
+out/
+logs/
+docs/figures/
+assets/DeCo*
